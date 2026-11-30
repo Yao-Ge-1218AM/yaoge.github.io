@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142f40">
+  <title>Yao Ge | Biomedical NLP &amp; Research Agents</title>
+  <meta name="description" content="Yao Ge, Ph.D. — Postdoctoral Visiting Fellow at NIH's National Library of Medicine. Research in biomedical NLP, evidence-grounded research agents, and reliable evaluation.">
+  <meta property="og:title" content="Yao Ge | Biomedical NLP & Research Agents">
+  <meta property="og:description" content="Research at the intersection of language, scientific evidence, and reliable AI.">
+  <meta property="og:type" content="website">
+      <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="wordmark" href="#home" aria-label="Yao Ge home">Yao Ge<span class="wordmark-period">.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu <span aria-hidden="true">☰</span></button>
+      <nav id="main-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#background">Background</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cv" href="assets/Yao_Ge_CV.pdf" target="_blank" rel="noopener">CV <span class="file-type">PDF</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" id="home" aria-labelledby="hero-name">
+      <div class="hero-copy">
+        <p class="eyebrow">Biomedical NLP · Scientific AI</p>
+        <h1 id="hero-name">Yao Ge<span class="degree">Ph.D.</span></h1>
+        <div class="profile-identity">
+          <img class="profile-portrait" src="assets/yao-ge-portrait.jpg" alt="Portrait of Yao Ge" width="1544" height="1441" fetchpriority="high" decoding="async">
+          <div class="profile-affiliation">
+            <p class="role">Postdoctoral Visiting Fellow</p>
+            <p class="affiliation">National Library of Medicine, NIH</p>
+          </div>
+        </div>
+        <p class="hero-intro">I study how language models and AI agents can work reliably with <em>biomedical language</em> and <em>scientific evidence</em>.</p>
+        <div class="hero-links" aria-label="Professional profiles">
+          <a class="button button-primary" href="#research">Explore my research</a>
+          <a class="text-link" href="https://scholar.google.com/citations?user=MT3FytsAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+          <a class="text-link" href="mailto:yao.ge@nih.gov">Email</a>
+        </div>
+      </div>
+      <aside class="research-note" aria-label="Research perspective">
+        <span class="note-kicker">Research perspective</span>
+        <p class="note-title">From language<br>to evidence.</p>
+        <p class="note-description">Building the methods that connect what models say to the evidence behind it.</p>
+        <div class="note-topics">
+          <span>Biomedical language understanding</span>
+          <span>Evidence-grounded research agents</span>
+          <span>Controlled, reproducible evaluation</span>
+        </div>
+        <div class="note-bottom"><span>NLP</span><span>Information retrieval</span><span>AI agents</span></div>
+      </aside>
+    </section>
+
+    <section class="section container about-section" id="about" aria-labelledby="about-title">
+      <div class="section-label"><p class="eyebrow">Introduction</p><h2 id="about-title">About me</h2></div>
+      <div class="prose">
+        <p>I am a Postdoctoral Visiting Fellow in the Division of Intramural Research at the <strong>National Library of Medicine, National Institutes of Health</strong>, working with <strong>Zhiyong Lu</strong>. My research brings together natural language processing, information retrieval, and biomedical AI.</p>
+        <p>My work spans few-shot language understanding, retrieval-augmented generation, and clinical information extraction. I am now investigating evidence-grounded research agents and controlled evaluation of their behavior: how they identify research objects, retrieve evidence, and decide what to verify.</p>
+        <p>I received my Ph.D. in Computer Science and Informatics from <strong>Emory University</strong> in December 2024, advised by <strong>Abeed Sarker</strong>. My dissertation on sparse concept recognition in medical texts received Emory’s <strong>2025 Outstanding Dissertation Award</strong>.</p>
+      </div>
+    </section>
+
+    <section class="research-band" id="research" aria-labelledby="research-title">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">Questions &amp; directions</p><h2 id="research-title">Research</h2></div><p class="section-deck">Understanding language.<br>Grounding evidence. Evaluating agents.</p></div>
+        <div class="research-row" id="research-agents">
+          <div><p class="research-category">Current direction</p><h3>Evidence-grounded<br>research agents</h3></div>
+          <div class="research-detail"><p>How can an agent keep track of the right scientific objects and the evidence that supports a conclusion? I am investigating evidence retrieval and persistent evidence state. A related research interest is time-aware grounding for biomedical research.</p><p class="project-line"><strong>DeepSearchZero</strong><span class="tag">Ongoing research</span></p><p class="small-description">Studying how a meta-agent can improve the external research workflow while the task model, tools, corpus, budget, and evaluator remain fixed.</p></div>
+        </div>
+        <div class="research-row">
+          <div><p class="research-category">Methods &amp; evaluation</p><h3>Reliable agent<br>behavior</h3></div>
+          <div class="research-detail"><p>Which search, grounding, verification, and stopping controls help an agent—and when? My research aims to make these controls explicit experimental variables, with attention to scientific outcomes, resource use, and variation across runs.</p><p class="research-keywords">Controlled comparisons <span>·</span> Reproducibility <span>·</span> Evidence provenance</p></div>
+        </div>
+        <div class="research-row" id="research-clinical">
+          <div><p class="research-category">Research foundation</p><h3>Biomedical language<br>understanding</h3></div>
+          <div class="research-detail"><p>I develop data-efficient methods for recognizing biomedical concepts, including structured prompting, retrieval-selected examples, and knowledge-informed data generation. In clinical research, I work on longitudinal adverse-event documentation with supporting evidence for expert review.</p><p class="project-line"><strong>Longitudinal adverse-event documentation</strong><span class="tag">Submitted manuscript</span></p><p class="small-description">Retrospectively evaluated using clinical notes and laboratory records from 60 patients across three oncology trials, in collaboration with National Cancer Institute investigators.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container publications-section" id="publications" aria-labelledby="publications-title">
+      <div class="section-heading"><div><p class="eyebrow">Writing &amp; scholarship</p><h2 id="publications-title">Selected publications</h2></div><a class="text-link" href="https://scholar.google.com/citations?user=MT3FytsAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Full list on Google Scholar</a></div>
+      <div class="publication-toolbar" hidden>
+        <div class="publication-filters" role="group" aria-label="Filter publications">
+          <button class="filter active" type="button" data-filter="all" aria-pressed="true">All selected</button>
+          <button class="filter" type="button" data-filter="published" aria-pressed="false">Published</button>
+          <button class="filter" type="button" data-filter="preprint" aria-pressed="false">Preprints</button>
+        </div>
+        <p class="publication-count" aria-live="polite">8 works</p>
+      </div>
+      <div class="publication-list">
+        <article class="publication" data-type="published" data-cite="ge2026dynamic">
+          <div class="publication-year">2026</div><div class="publication-body"><p class="venue">npj Artificial Intelligence <span>· Journal article</span></p><h3><a href="https://doi.org/10.1038/s44387-025-00062-2" target="_blank" rel="noopener noreferrer">Improving few-shot named entity recognition for large language models using structured dynamic prompting with retrieval augmented generation</a></h3><p class="authors"><strong>Y. Ge</strong>, Y. Guo, S. Das, and A. Sarker</p><div class="paper-links"><a href="https://doi.org/10.1038/s44387-025-00062-2" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/Yao-Ge-1218AM/RAG-based-Dynamic-Prompting/" target="_blank" rel="noopener noreferrer">Code</a><button class="cite-toggle" type="button" hidden aria-expanded="false" aria-controls="cite-ge2026dynamic">BibTeX</button></div><div class="citation-panel" id="cite-ge2026dynamic" hidden></div></div>
+        </article>
+        <article class="publication" data-type="published" data-cite="das2025twolayer">
+          <div class="publication-year">2025</div><div class="publication-body"><p class="venue">Journal of Medical Internet Research <span>· Journal article</span></p><h3><a href="https://doi.org/10.2196/66220" target="_blank" rel="noopener noreferrer">Two-Layer Retrieval-Augmented Generation Framework for Low-Resource Medical Question Answering Using Reddit Data: Proof-of-Concept Study</a></h3><p class="authors">S. Das*, <strong>Y. Ge*</strong>, Y. Guo, et al. <span class="equal-note">* Equal contribution</span></p><div class="paper-links"><a href="https://doi.org/10.2196/66220" target="_blank" rel="noopener noreferrer">Paper</a><button class="cite-toggle" type="button" hidden aria-expanded="false" aria-controls="cite-das2025twolayer">BibTeX</button></div><div class="citation-panel" id="cite-das2025twolayer" hidden></div></div>
+        </article>
+        <article class="publication" data-type="preprint" data-cite="ge2025hilgen">
+          <div class="publication-year">2025</div><div class="publication-body"><p class="venue">arXiv <span>· Preprint</span></p><h3><a href="https://arxiv.org/abs/2503.04930" target="_blank" rel="noopener noreferrer">HILGEN: Hierarchically-informed data generation for biomedical NER using knowledgebases and large language models</a></h3><p class="authors"><strong>Y. Ge</strong>, Y. Guo, S. Das, S. Rajwal, S. Bozkurt, and A. Sarker</p><div class="paper-links"><a href="https://arxiv.org/abs/2503.04930" target="_blank" rel="noopener noreferrer">Preprint</a><button class="cite-toggle" type="button" hidden aria-expanded="false" aria-controls="cite-ge2025hilgen">BibTeX</button></div><div class="citation-panel" id="cite-ge2025hilgen" hidden></div></div>
+        </article>
+        <article class="publication" data-type="published" data-cite="ge2024augmentation">
+          <div class="publication-year">2024</div><div class="publication-body"><p class="venue">MEDINFO 2023 · Studies in Health Technology and Informatics <span>· Proceedings paper, published 2024</span></p><h3><a href="https://doi.org/10.3233/SHTI231053" target="_blank" rel="noopener noreferrer">Data augmentation with nearest neighbor classifier for few-shot named entity recognition</a></h3><p class="authors"><strong>Y. Ge</strong>, M. A. Al-Garadi, and A. Sarker</p><div class="paper-links"><a href="https://doi.org/10.3233/SHTI231053" target="_blank" rel="noopener noreferrer">Paper</a><button class="cite-toggle" type="button" hidden aria-expanded="false" aria-controls="cite-ge2024augmentation">BibTeX</button></div><div class="citation-panel" id="cite-ge2024augmentation" hidden></div></div>
+        </article>
+        <article class="publication" data-type="preprint" data-cite="ge2024reddit">
+          <div class="publication-year">2024</div><div class="publication-body"><p class="venue">arXiv <span>· Preprint</span></p><h3><a href="https://arxiv.org/abs/2405.06145" target="_blank" rel="noopener noreferrer">Reddit-Impacts: A named entity recognition dataset for analyzing clinical and social effects of substance use derived from social media</a></h3><p class="authors"><strong>Y. Ge</strong>, S. Das, K. O’Connor, M. A. Al-Garadi, G. Gonzalez-Hernandez, and A. Sarker</p><div class="paper-links"><a href="https://arxiv.org/abs/2405.06145" target="_blank" rel="noopener noreferrer">Preprint</a><button class="cite-toggle" type="button" hidden aria-expanded="false" aria-controls="cite-ge2024reddit">BibTeX</button></div><div class="citation-panel" id="cite-ge2024reddit" hidden></div></div>
+        </article>
+        <article class="publication" data-type="published" data-cite="ge2023review">
+          <div class="publication-year">2023</div><div class="publication-body"><p class="venue">Journal of Biomedical Informatics <span>· Review article</span></p><h3><a href="https://doi.org/10.1016/j.jbi.2023.104458" target="_blank" rel="noopener noreferrer">Few-shot learning for medical text: A review of advances, trends, and opportunities</a></h3><p class="authors"><strong>Y. Ge</strong>, Y. Guo, S. Das, M. A. Al-Garadi, and A. Sarker</p><div class="paper-links"><a href="https://doi.org/10.1016/j.jbi.2023.104458" target="_blank" rel="noopener noreferrer">Paper</a><button class="cite-toggle" type="button" hidden aria-expanded="false" aria-controls="cite-ge2023review">BibTeX</button></div><div class="citation-panel" id="cite-ge2023review" hidden></div></div>
+        </article>
+        <article class="publication" data-type="published" data-cite="ge2022comparison">
+          <div class="publication-year">2022</div><div class="publication-body"><p class="venue">IEEE International Conference on Healthcare Informatics <span>· Conference paper</span></p><h3><a href="https://doi.org/10.1109/ICHI54592.2022.00024" target="_blank" rel="noopener noreferrer">A comparison of few-shot and traditional named entity recognition models for medical text</a></h3><p class="authors"><strong>Y. Ge</strong>, Y. Guo, Y. C. Yang, M. A. Al-Garadi, and A. Sarker</p><div class="paper-links"><a href="https://doi.org/10.1109/ICHI54592.2022.00024" target="_blank" rel="noopener noreferrer">Paper</a><button class="cite-toggle" type="button" hidden aria-expanded="false" aria-controls="cite-ge2022comparison">BibTeX</button></div><div class="citation-panel" id="cite-ge2022comparison" hidden></div></div>
+        </article>
+        <article class="publication" data-type="published" data-cite="sarker2021longcovid">
+          <div class="publication-year">2021</div><div class="publication-body"><p class="venue">JAMIA Open <span>· Journal article</span></p><h3><a href="https://doi.org/10.1093/jamiaopen/ooab075" target="_blank" rel="noopener noreferrer">Mining long-COVID symptoms from Reddit: Characterizing post-COVID syndrome from patient reports</a></h3><p class="authors">A. Sarker and <strong>Y. Ge</strong></p><div class="paper-links"><a href="https://doi.org/10.1093/jamiaopen/ooab075" target="_blank" rel="noopener noreferrer">Paper</a><button class="cite-toggle" type="button" hidden aria-expanded="false" aria-controls="cite-sarker2021longcovid">BibTeX</button></div><div class="citation-panel" id="cite-sarker2021longcovid" hidden></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="background-band" id="background" aria-labelledby="background-title">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">Academic path</p><h2 id="background-title">Background</h2></div><a class="text-link" href="assets/Yao_Ge_CV.pdf" target="_blank" rel="noopener">Download full CV <span class="file-type">PDF</span></a></div>
+        <div class="background-grid">
+          <div><h3 class="column-title">Appointments &amp; education</h3>
+            <div class="timeline-item"><p class="timeline-date">2025–present</p><h4>National Library of Medicine, NIH</h4><p>Postdoctoral Visiting Fellow</p><p class="timeline-note">Advisor: Zhiyong Lu</p></div>
+            <div class="timeline-item"><p class="timeline-date">2019–2024</p><h4>Emory University</h4><p>Ph.D., Computer Science and Informatics</p><p class="timeline-note">Advisor: Abeed Sarker</p><p class="award-note">2025 Outstanding Dissertation Award</p></div>
+            <div class="timeline-item"><p class="timeline-date">2016–2019</p><h4>Shandong University</h4><p>M.S., Computer Technique</p></div>
+            <div class="timeline-item"><p class="timeline-date">2012–2016</p><h4>Hainan University</h4><p>B.S., Information Security</p></div>
+          </div>
+          <div class="teaching-service"><h3 class="column-title">Teaching, mentoring &amp; service</h3>
+            <div class="service-block"><h4>Teaching &amp; mentoring</h4><p>Teaching assistantships in introductory computer science, database systems, and cryptography. Prepared and delivered six 90-minute guest lectures at Emory on programming, NLP, and biomedical text analysis.</p><p>Mentored an undergraduate information-retrieval project and provided near-peer guidance in entity and relation extraction.</p></div>
+            <div class="service-block"><h4>Shared task organization</h4><p>SMM4H clinical and social impacts extraction at ACL 2024, and stress classification at COLING 2022.</p></div>
+            <div class="service-block"><h4>Selected reviewing</h4><p>Nature Communications, npj Digital Medicine, JAMIA, JAMIA Open, Bioinformatics, and Natural Language Processing.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section container" id="contact" aria-labelledby="contact-title">
+      <div><p class="eyebrow">Get in touch</p><h2 id="contact-title">Let’s connect.</h2><p>I welcome conversations about biomedical NLP,<br class="desktop-break"> evidence-grounded AI, and research collaboration.</p></div>
+      <div class="contact-links"><a class="contact-email" href="mailto:yao.ge@nih.gov">yao.ge@nih.gov</a><p>National Library of Medicine, NIH<br>Rockville, Maryland</p><div class="social-links"><a href="https://scholar.google.com/citations?user=MT3FytsAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a><a href="https://www.linkedin.com/in/yao-ge-a78773205/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/Yao-Ge-1218AM/RAG-based-Dynamic-Prompting/" target="_blank" rel="noopener noreferrer">Research code</a></div></div>
+    </section>
+  </main>
+  <footer class="container site-footer"><p>© 2026 Yao Ge</p><p>Last updated November 2026</p></footer>
+</body>
+</html>
