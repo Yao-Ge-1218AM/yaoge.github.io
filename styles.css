@@ -20,3 +20,52 @@
 .text-link,.paper-links a,.paper-links button,.social-links a,.filter,.copy-citation{font-size:.875rem}
 .note-topics span,.small-description,.research-keywords,.authors,.timeline-item>p:not(.timeline-date){font-size:.875rem}
 @media(max-width:640px){.prose p,.research-detail>p:first-child,.service-block p,.contact-section>div>p:last-child{font-size:1rem}.note-description,.note-topics span,.small-description,.research-keywords,.authors,.project-line{font-size:.875rem}.note-kicker{font-size:.75rem}.venue,.publication-year,.research-category,.column-title,.timeline-date{font-size:.8125rem}.tag,.equal-note,.site-footer{font-size:.75rem}.filter{font-size:.875rem;padding:6px 9px}.publication-toolbar{flex-wrap:wrap;gap:12px}.hero-links .text-link{font-size:.875rem}}
+
+/* Keep long titles and open citations inside the publication column. */
+.publication-body {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.project-line a {
+  text-decoration-color: #a7b9bd;
+  text-underline-offset: 4px;
+}
+.equal-note {
+  color: var(--accent);
+  font-size: .8125rem;
+}
+@media (max-width: 640px) {
+  .publication-filters {
+    width: 100%;
+    gap: 3px;
+  }
+  .filter {
+    padding-inline: 7px;
+  }
+  .publication-toolbar {
+    gap: 6px;
+  }
+}
+@media (max-width: 365px) {
+  .publication-filters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+/* Spacing for older WebViews that ignore logical margins and flex gaps. */
+@supports not (margin-inline: auto) {
+  .container { margin-left: auto; margin-right: auto; }
+  .profile-portrait { margin-right: 18px; }
+  .social-links > * + *, .paper-links > * + *, .hero-links > * + * { margin-left: 16px; }
+  .project-line > * + *, .note-bottom > * + *, .menu-toggle span { margin-left: 10px; }
+  .filter { padding-left: 7px; padding-right: 7px; }
+  @media (min-width: 641px) {
+    nav a + a { margin-left: 14px; }
+  }
+  @media (min-width: 880px) {
+    nav a + a { margin-left: 24px; }
+  }
+  @media (max-width: 640px) {
+    .section-heading > * + *, .publication-count { margin-top: 10px; }
+  }
+}

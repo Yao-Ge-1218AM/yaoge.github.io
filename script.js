@@ -1,6 +1,12 @@
 'use strict';
 
 const citations = {
+  geOncologyAdverseEvents: `@article{geOncologyAdverseEvents,
+  title = {{AI}-assisted Longitudinal Adverse Event Documentation Workflow in Oncology Clinical Trials},
+  author = {Ge, Yao and Gulley, James L. and Floudas, Charalampos S. and Lu, Zhiyong},
+  journal = {Journal of the American Medical Informatics Association},
+  note = {Accepted for publication}
+}`,
   ge2026dynamic: `@article{ge2026dynamic,
   title = {Improving few-shot named entity recognition for large language models using structured dynamic prompting with retrieval augmented generation},
   author = {Ge, Yao and Guo, Y. and Das, S. and Sarker, Abeed},
@@ -18,7 +24,7 @@ const citations = {
   volume = {27},
   pages = {e66220},
   doi = {10.2196/66220},
-  note = {S. Das and Y. Ge contributed equally}
+  note = {S. Das and Y. Ge contributed equally as co-first authors}
 }`,
   ge2025hilgen: `@misc{ge2025hilgen,
   title = {{HILGEN}: Hierarchically-informed data generation for biomedical {NER} using knowledgebases and large language models},
@@ -105,20 +111,31 @@ window.matchMedia('(min-width: 641px)').addEventListener('change', closeMenu);
 const publicationRows = [...document.querySelectorAll('.publication')];
 const filterButtons = [...document.querySelectorAll('.filter')];
 document.querySelector('.publication-toolbar').hidden = false;
+
+function filterPublications(filter) {
+  filterButtons.forEach(button => {
+    const selected = button.dataset.filter === filter;
+    button.classList.toggle('active', selected);
+    button.setAttribute('aria-pressed', String(selected));
+  });
+  let count = 0;
+  publicationRows.forEach(row => {
+    row.hidden = filter !== 'all' && row.dataset.type !== filter;
+    if (!row.hidden) count++;
+  });
+  document.querySelector('.publication-count').textContent = `${count} ${count === 1 ? 'work' : 'works'}`;
+}
+
 filterButtons.forEach(button => {
-  button.addEventListener('click', () => {
-    const filter = button.dataset.filter;
-    filterButtons.forEach(item => {
-      const selected = item === button;
-      item.classList.toggle('active', selected);
-      item.setAttribute('aria-pressed', String(selected));
-    });
-    let count = 0;
-    publicationRows.forEach(row => {
-      row.hidden = filter !== 'all' && row.dataset.type !== filter;
-      if (!row.hidden) count++;
-    });
-    document.querySelector('.publication-count').textContent = `${count} ${count === 1 ? 'work' : 'works'}`;
+  button.addEventListener('click', () => filterPublications(button.dataset.filter));
+});
+filterPublications('all');
+
+// Reveal the linked paper before the browser scrolls to it.
+document.querySelectorAll('.research-detail a[href^="#"]').forEach(link => {
+  link.addEventListener('click', () => {
+    const target = document.getElementById(link.hash.slice(1));
+    if (target && target.hidden) filterPublications('all');
   });
 });
 
